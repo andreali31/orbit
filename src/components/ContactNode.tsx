@@ -18,7 +18,7 @@ export function ContactNode({
   onHover,
   onSelect,
 }: ContactNodeProps) {
-  const [imgFailed, setImgFailed] = useState(false)
+  const [imgFailed, setImgFailed] = useState(!contact.photo)
   const floatDelay = (contact.name.length % 7) * 0.35
   const isUrgent = contact.state === 'waitingYou'
   const isUnread = contact.unread > 0
@@ -76,7 +76,7 @@ export function ContactNode({
                 isUnread && !isUrgent && 'ring-2 ring-sky/55',
               )}
             >
-              {!imgFailed ? (
+              {contact.photo && !imgFailed ? (
                 <img
                   src={contact.photo}
                   alt={contact.name}

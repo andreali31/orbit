@@ -77,11 +77,17 @@ export function OpenLoopsPanel({
                             className="rounded-lg border border-[#ece5dc] bg-white/70 p-3.5 shadow-[0_1px_0_rgba(255,255,255,0.75)] transition-colors hover:bg-white/86"
                           >
                             <div className="flex gap-3">
-                              <img
-                                src={contact.photo}
-                                alt=""
-                                className="h-10 w-10 rounded-full object-cover"
-                              />
+                              {contact.photo ? (
+                                <img
+                                  src={contact.photo}
+                                  alt=""
+                                  className="h-10 w-10 rounded-full object-cover"
+                                />
+                              ) : (
+                                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#efe8de] text-[12px] font-semibold text-[#6d655c] ring-1 ring-white/80">
+                                  {contact.initials}
+                                </div>
+                              )}
                               <div className="min-w-0 flex-1">
                                 <div className="flex items-baseline justify-between gap-2">
                                   <p className="text-[13.5px] font-semibold text-ink">
