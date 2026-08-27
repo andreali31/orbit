@@ -1,9 +1,9 @@
 import type { Contact, LoopItem } from './types'
+import userPhoto from './assets/profile.png'
 
 export const USER = {
   name: 'You',
-  photo:
-    'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&h=200&q=80',
+  photo: userPhoto,
 }
 
 export const CONTACTS: Contact[] = [
