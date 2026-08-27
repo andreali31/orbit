@@ -30,3 +30,9 @@ If you are developing a production application, we recommend enabling type-aware
 ```
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+
+## GitHub Pages
+
+This project is configured for GitHub Pages at `/orbit/` via Vite's `base` option.
+The included `.github/workflows/deploy.yml` workflow builds `dist` and deploys it
+with GitHub Actions whenever `main` is pushed.
